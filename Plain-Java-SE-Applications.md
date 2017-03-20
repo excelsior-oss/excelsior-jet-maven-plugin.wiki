@@ -1,4 +1,4 @@
-## Build process
+### Build process
 
 The native build is performed in the `jet` subdirectory
 of the Maven `target` directory.
