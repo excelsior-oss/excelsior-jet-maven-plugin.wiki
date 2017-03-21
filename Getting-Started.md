@@ -1,5 +1,3 @@
-## Getting Started
-
 If your project is a plain Java SE application, you need to copy and paste
 the following configuration into the `<plugins>` section
 of your `pom.xml` file:

@@ -1,4 +1,4 @@
-### Build process
+## Build Process
 
 The native build is performed in the `jet` subdirectory
 of the Maven `target` directory.
@@ -22,7 +22,7 @@ configuration parameter to have the plugin create an Excelsior Installer setup i
 and on OS X, setting `<packaging>osx-app-bundle</packaging>` will result in the creation
 of an application bundle and, optionally, a native OS X installer package (`.pkg` file).
 
-### Performing a Test Run
+## Performing a Test Run
 
 The plugin can run your Java application on the Excelsior JET JVM
 using a JIT compiler before pre-compiling it to native code. This so-called Test Run

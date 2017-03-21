@@ -1,5 +1,3 @@
-## Windows Services
-
 A Windows service, formerly known as NT service, is a special long-running process that may be launched during
 operating system bootstrap.
 An essential feature of a service is the ability to run even if no user is logged on to the system.
@@ -14,7 +12,7 @@ using which it can be installed to/removed from the system. A service can be ins
 (to be launched at system bootstrap) or manual (to be activated later by a user
 through the start button in the Windows Control Panel/Services).
 
-#### Adding dependency on the Excelsior JET WinService API
+## Adding Dependency on the Excelsior JET WinService API
 
 A Windows service program must register a callback routine (so called control handler)
 that is invoked by the system on service initialization, interruption, resume, etc.
@@ -39,7 +37,7 @@ to the `<dependencies>` section  of your `pom.xml` file:
 </dependency>
 ```
 
-#### Windows Service Configuration
+## Windows Service Configuration
 
 To create a Windows Service,
 add the following Excelsior JET Maven plugin configuration:
@@ -126,7 +124,7 @@ Please note that in this case `<arguments>` will have the syntax of multi-app ex
 so to pass arguments to your service and not to the Excelsior JET JVM,
 add `"-args"` (without the quotes) as the first argument.
 
-#### Test Run of Windows Services
+## Test Run of Windows Services
 
 Unfortunately, a service cannot be registered in the system before its compilation,
 so a fully functional Test Run is not available for Windows Services. However, it is recommended

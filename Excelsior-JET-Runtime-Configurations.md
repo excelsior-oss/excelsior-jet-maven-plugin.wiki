@@ -1,5 +1,3 @@
-## Excelsior JET Runtime Configurations
-
 The plugin enables you to configure the Excelsior JET Runtime via the `<runtime>` configuration section:
 
 ```xml
@@ -9,7 +7,7 @@ The plugin enables you to configure the Excelsior JET Runtime via the `<runtime>
 
 that may contain parameters described below.
 
-##### Runtime Flavor Selection
+## Runtime Flavor Selection
 
 Excelsior JET VM comes with multiple implementations of the runtime system,
 optimized for different hardware configurations and application types.
@@ -21,7 +19,7 @@ The flavors available in the Enterprise Edition and the Evaluation Package are
 For details, refer to the Excelsior JET User's Guide, Chapter *"Application
 Considerations"*, section *"Runtime Selection"*.
 
-##### Changing Default Runtime Location
+## Changing Default Runtime Location
 
 By default, Excelsior JET places its runtime files required for the
 generated executable to work in a folder named `"rt"` located next to that executable.
@@ -29,7 +27,7 @@ You may change that default location with the `<location>` parameter of the `<ru
 
 **Note:** This functionality is only available in Excelsior JET 11.3 and above.
 
-##### Compact Profiles
+## Compact Profiles
 
 Java SE 8 defines three subsets of the standard Platform API called compact profiles.
 Excelsior JET enables you to deploy your application with one of those subsets.
@@ -43,7 +41,7 @@ or the entire Platform API (`full`) if there is no such profile.
 
 **Note:** This functionality is only available in Excelsior JET 11.3 and above.
 
-##### Locales and Charsets
+## Locales and Charsets
 
 Additional locales and character encoding sets that may potentially be in use in the regions
 where you distribute your application can be added to the package with the following configuration:
@@ -68,7 +66,7 @@ The available sets of locales and encodings are:
 
 By default, only the `European` locales are added.
 
-##### Optional Components
+## Optional Components
 
 To include optional JET Runtime components in the package, use the following configuration:
 
@@ -93,7 +91,7 @@ The available optional components are:
 *Note:* by default, the plugin automatically includes the optional components which the compiler detected
    as used when building the executable(s).
 
-##### Disk Footprint Reduction
+## Disk Footprint Reduction
 
 The 32-bit versions of Excelsior JET are capable of reducing the disk footprint of an application
 compiled with the [Global Optimizer](#global-optimizer) enabled, by compressing the (supposedly) unused Java SE API
@@ -114,7 +112,7 @@ The available modes are:
                   onto the heap and can be garbage collected later.
 * `high-disk` - compress as in the `high-memory` mode, decompress to the temp directory
 
-##### Java Runtime Slim-Down Configurations
+## Java Runtime Slim-Down Configurations
 
 The 32-bit versions of Excelsior JET feature Java Runtime Slim-Down, a unique
 Java application deployment model delivering a significant reduction

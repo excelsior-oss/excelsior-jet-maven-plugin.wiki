@@ -1,5 +1,3 @@
-## Customizing Package Content
-
 By default, the final package contains just the resulting executable and the necessary Excelsior JET Runtime files.
 However, you may want the plugin to add other files to it: README, license, media, help files,
 third-party native libraries, and so on. For that, add the following configuration parameter:

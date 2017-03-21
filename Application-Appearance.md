@@ -1,4 +1,3 @@
-## Application appearance
 If the startup of your client application takes longer than you would have liked,
 the thumb rule is to show a splash screen.
 A splash screen provides visial feedback about the loading process to the end user, and

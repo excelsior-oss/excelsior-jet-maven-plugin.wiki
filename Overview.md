@@ -1,5 +1,3 @@
-## Overview
-
 This plugin will transform your application into an optimized native executable for the platform
 on which you run Maven, and place it into a separate directory together with all required
 Excelsior JET runtime files. In addition, it can either pack that directory into a zip archive
@@ -35,7 +33,7 @@ to a Tomcat application server instance, then you can use this plugin.
 Invocation Dynamic Libraries and Windows Services are essentially special build modes
 of plain Java SE applications that yield different executable types: dynamic libraries or Windows services.
 
-### Missing Functionality
+## Missing Functionality
 
 The current plugin version supports almost all features accessible through the Excelsior JET GUIs
 (JET Control Panel and JetPackII). The only bits of functionality that are missing are as follows:

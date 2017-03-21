@@ -1,5 +1,3 @@
-## Excelsior Installer Configurations
-
 The plugin supports the creation of Excelsior Installer setups -
 conventional installer GUIs for Windows or self-extracting archives with command-line interface
 for Linux.

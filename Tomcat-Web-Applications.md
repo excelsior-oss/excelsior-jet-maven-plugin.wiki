@@ -1,4 +1,3 @@
-## Building Tomcat Web Applications
 The plugin enables you to compile Apache Tomcat together with your Web applications down
 to a native binary using Excelsior JET. Compared to running your
 application on a conventional JVM, this has the following benefits:
@@ -15,11 +14,12 @@ application on a conventional JVM, this has the following benefits:
 * Security and IP protection, as reverse engineering of sensitive application code
   becomes much more expensive and the exposure of yet unknown to you security vulnerabilities is reduced
 
-#### Supported Tomcat versions
+## Supported Tomcat versions
+
 Excelsior JET 11 supports Apache Tomcat 5.0.x (starting from version 5.0.1), 5.5.x, 6.0.x,
 and 7.0.x up to version 7.0.62. Excelsior JET 11.3 adds support for Tomcat 8.0 and Tomcat 7.0.63+ versions.
 
-#### Usage
+## Usage
 
 The plugin will treat your Maven project as a Tomcat Web application project if its `<packaging>` type is `war`.
 To enable native compliation of your Tomcat Web application, you need to copy and paste the following configuration into the `<plugins>` section of your `pom.xml` file:
@@ -53,7 +53,8 @@ a set of standard examples in the `webapps` directory, which are most likely not
 So it is safe to remove them from the `webapps` directory of the master Tomcat installation, making it empty.
 
 
-#### Build process
+## Build process
+
 During the build of your application, the plugin first copies the master Tomcat installation to the `jet/build` subdirectory.
 Then it copies your main project artifact (`.war` file) to the `webapps` subdirectory of that copy,
 and compiles it all together into a native executable.
@@ -73,7 +74,8 @@ a zip archive named `${project.build.finalName}.zip`
 so as to aid single file re-distribution.
 Other packaging types that are available for plain Java SE applications are supported for Tomcat as well (see above).
 
-#### Tomcat configuration parameters
+## Tomcat configuration parameters
+
 Most configuration parameters that are available for plain Java SE applications listed above
 are also available for Tomcat web applications. There are also a few Tomcat-specific configuration parameters that
 you may set within the `<tomcat>` section:
@@ -129,7 +131,8 @@ you may set within the `<tomcat>` section:
 
     **Note:** This functionality is only available in Excelsior JET 11.3 and above.
 
-#### Multiple Web applications and Tomcat installation configuration
+## Multiple Web applications and Tomcat installation configuration
+
 Excelsior JET can also compile multiple Web applications deployed onto a single Tomcat instance.
 
 To do this with the help of this plugin, you need to do the following:
@@ -150,7 +153,7 @@ Similarly, if you need any additional files included in the resulting installati
 place them in the master Tomcat installation as well: the plugin will copy them into the final package
 automatically.
 
-#### Test Run of a Tomcat Web application
+## Test Run of A Tomcat Web Application
 
 You can launch your Tomcat Web application on Excelsior JET JVM using a JIT compiler
 before pre-compiling it to native code using the

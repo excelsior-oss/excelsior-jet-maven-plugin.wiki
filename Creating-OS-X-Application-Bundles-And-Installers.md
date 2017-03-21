@@ -1,5 +1,3 @@
-#### Creating OS X application bundles and installers
-
 The plugin supports the creation of OS X application bundles and installers.
 
 To create an OS X application bundle, add the following configuration

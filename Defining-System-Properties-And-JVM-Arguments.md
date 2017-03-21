@@ -1,5 +1,3 @@
-#### Defining System Properties and JVM Arguments
-
 Unless you opted for multi-app executable generation, the resulting executable interprets
 all its command-line arguments as arguments of the main class you have specified.
 In other words, there is no place on the application command line for an argument

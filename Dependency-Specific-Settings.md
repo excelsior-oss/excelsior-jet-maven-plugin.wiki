@@ -1,5 +1,3 @@
-## Dependency-specific Settings
-
 As mentioned [above](#build-process), the plugin automatically picks up and compiles the run time dependencies
 of your Maven project.
 In addition, the plugin enables you to specify certain processing rules separately
@@ -9,7 +7,7 @@ for each dependency, or for groups of dependencies:
 - enable selective optimization of classes
 - control packing of resource files into the resulting executable
 
-##### Dependencies Configuration
+## Dependencies Configuration
 
 To set these properties for a particular dependency, add the following configuration
 to the plugin configuration section:
@@ -59,7 +57,7 @@ with the `<path>` parameter pointing to the respective directory or jar/zip file
 You may also use the `<path>` parameter to identify project dependencies that are described with
 the `<systemPath>` parameter.
 
-##### Code Protection
+## Code Protection
 
 If you need to protect your classes from decompilers,
 make sure that the respective dependencies have the `<protect>` property set to `all`.
@@ -68,7 +66,7 @@ set it to the `not-required` value instead. The latter setting may reduce the bu
 the resulting executable in some cases.
 
 
-##### Selective Optimization
+## Selective Optimization
 
 To optimize all classes and all methods of each class of a dependency for performance,
 set its `<optimize>` property to `all`. The other valid value of that property is `auto-detect`.
@@ -84,8 +82,7 @@ via the Reflection API at run time. That said, you can help it significantly to 
 dynamic class usage by performing a [Test Run](#performing-a-test-run) prior to the build.
 
 
-##### Optimization Presets
-
+## Optimization Presets
 
 If you do not configure the above settings for any dependencies, all classes from
 all dependencies will be compiled to native code.
@@ -136,7 +133,7 @@ The following configuration is therefore equivalent to the above example:
 </dependencies>
 ```
 
-##### Resource Packing
+## Resource Packing
 
 **Note:** This section only applies to dependencies that are jar or zip files.
 
@@ -188,7 +185,7 @@ Note that the only valid value of the `<pack>` property for directories is `none
 so there is no need to set it in the respective `<dependency>` configuration.
 
 
-##### Ignoring project dependencies
+## Ignoring Project Dependencies
 
 If you build your main artifact as a so called fat jar (using
 `maven-assembly-plugin` with `jar-with-dependencies`,
@@ -202,7 +199,7 @@ and for the entries of the `<dependencies>` section of the plugin that are ident
 with the `<path>` parameter, if any.
 
 
-##### Tomcat web application dependencies
+## Tomcat Web Application Dependencies
 
 You may configure Tomcat web application dependencies as described above, except that
 `<path>`, `<packagePath>`, and `<disableCopyToPackage>` parameters are not available for them.

@@ -59,7 +59,7 @@ date of the next version of your application. This way, you would ensure that no
 an outdated trial copy for evaluation.
 
 
-## Stack trace support
+## Stack Trace Support
 The Excelsior JET Runtime supports three modes of stack trace printing: `minimal`, `full`, and `none`.
 
 In the `minimal` mode (default), line numbers and names of some methods are omitted in call stack entries,
