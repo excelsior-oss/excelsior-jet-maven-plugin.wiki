@@ -76,8 +76,15 @@ Other packaging types that are available for plain Java SE applications are supp
 
 ## Tomcat configuration parameters
 
-Most configuration parameters that are available for plain Java SE applications listed above
-are also available for Tomcat web applications. There are also a few Tomcat-specific configuration parameters that
+Most configuration parameters that are available for
+[plain Java SE applications](Plain-Java-SE-Applications]
+are also available for Tomcat Web applications.
+One notable exception is that
+`<path>`, `<packagePath>`, and
+`<disableCopyToPackage>` parameters are not available
+Tomcat Web application [dependencies](Dependency-Specific-Settings).
+
+There are also a few Tomcat-specific configuration parameters that
 you may set within the `<tomcat>` section:
 
 * `<warDeployName>` - the name of the war file to be deployed into Tomcat.

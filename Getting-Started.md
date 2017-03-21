@@ -19,6 +19,8 @@ set the `<mainClass>` parameter<sup>\*</sup>, and use the following command line
 mvn jet:build
 ```
 
+## Other Application Types
+
 <sup>\*</sup> For a Tomcat Web application, the `<mainClass>` parameter is not needed.
 Instead, you would need to add the `<tomcatHome>` parameter pointing
 to a *clean* Tomcat installation, a copy of which will be used
@@ -28,3 +30,13 @@ See the [Tomcat Web Applications](Tomcat-Web-Applications) section for more deta
 An [Invocation Dynamic Library](Invocation-Dynamic-Libraries) does not need a main class either,
 and the main class of a [Windows Service](Windows-Services) application must extend a special class `com.excelsior.service.WinService`
 of the [Excelsior JET WinService API](https://github.com/excelsior-oss/excelsior-jet-winservice-api).
+
+## Configurations Other Than `<mainClass>`
+
+For the complete list of parameters, refer to
+the Javadoc of `@Parameter` field declarations of the
+[AbstractJetMojo](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/blob/master/src/main/java/com/excelsiorjet/maven/plugin/AbstractJetMojo.java)
+and [JetMojo](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/blob/master/src/main/java/com/excelsiorjet/maven/plugin/JetMojo.java)
+classes.
+Most of them have default values derived from your `pom.xml` project,
+such as the `<outputName>` parameter specifying the name of the resulting executable.

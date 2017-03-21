@@ -197,10 +197,3 @@ to disable compilation of project dependencies.
 Then you will only need to set the `protect/optimize/pack` properties for your main artifact
 and for the entries of the `<dependencies>` section of the plugin that are identified
 with the `<path>` parameter, if any.
-
-
-## Tomcat Web Application Dependencies
-
-You may configure Tomcat web application dependencies as described above, except that
-`<path>`, `<packagePath>`, and `<disableCopyToPackage>` parameters are not available for them.
-
