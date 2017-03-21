@@ -1,5 +1,5 @@
   * [Home](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki)
-  * [Prerequiseites](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Prerequisites)
+  * [Prerequisites](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Prerequisites)
   * [Getting Started](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Getting-Started)
 
 **Compilation Settings:**
@@ -11,7 +11,7 @@
 
 **Packaging Settings:**
 
-  * [Package Content](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Customizing-Package-Contents)
+  * [Package Contents](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Customizing-Package-Contents)
   * [System Properties And JVM Arguments](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Defining-System-Properties-And-JVM-Arguments)
   * [Excelsior JET Runtime](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Excelsior-JET-Runtime-Configurations)
   * [Excelsior Installer (Windows/Linux)](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Excelsior-Installer-Configurations)

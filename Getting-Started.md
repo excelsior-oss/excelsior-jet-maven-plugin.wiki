@@ -13,7 +13,7 @@ of your `pom.xml` file:
 </plugin>
 ```
 
-set the `<mainClass>` parameter<sup>\*</sup>, and use the following command line to build the application:
+set the `<mainClass>` parameter, and use the following command line to build the application:
 
 ```
 mvn jet:build

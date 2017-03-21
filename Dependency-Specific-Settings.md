@@ -1,5 +1,5 @@
-As mentioned [above](#build-process), the plugin automatically picks up and compiles the run time dependencies
-of your Maven project.
+Excelsior JET Maven plugin automatically picks up and compiles
+the run time dependencies of your  project.
 In addition, the plugin enables you to specify certain processing rules separately
 for each dependency, or for groups of dependencies:
 
@@ -79,7 +79,8 @@ uses only a fraction of their implementing classes. However, it is not recommend
 `auto-detect` value for the dependencies containing your own classes, because, in general,
 the Excelsior JET Optimizer cannot determine the exact set of used classes due to possible access
 via the Reflection API at run time. That said, you can help it significantly to detect such
-dynamic class usage by performing a [Test Run](#performing-a-test-run) prior to the build.
+dynamic class usage by performing a [Test Run](Plain-Java-SE-Applications#performing-a-test-run)
+prior to the build.
 
 
 ## Optimization Presets

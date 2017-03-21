@@ -82,7 +82,7 @@ are also available for Tomcat Web applications.
 One notable exception is that
 `<path>`, `<packagePath>`, and
 `<disableCopyToPackage>` parameters are not available
-Tomcat Web application [dependencies](Dependency-Specific-Settings).
+for Tomcat Web application [dependencies](Dependency-Specific-Settings).
 
 There are also a few Tomcat-specific configuration parameters that
 you may set within the `<tomcat>` section:
@@ -126,8 +126,7 @@ you may set within the `<tomcat>` section:
   the installer will register the Tomcat executable as a Windows service by default.
   You may set this parameter to `false` to disable that behavior.
   Otherwise, you may configure Windows Service-specific parameters for the Tomcat service by adding
-  a `<windowsService>` configuration section as described [here](#windows-service-configuration).
-
+  a `<windowsService>` configuration section as described [here](Windows-Services#windows-service-configuration).
     **Note:** This functionality is only available in Excelsior JET 11.3 and above.
 
 **New in 0.9.5:**
