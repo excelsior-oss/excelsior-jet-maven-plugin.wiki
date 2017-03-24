@@ -1,6 +1,11 @@
   * [Home](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki)
   * [Prerequisites](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Prerequisites)
   * [Getting Started](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Getting-Started)
+  * [Build Process](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process)
+
+      - [Test Run](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process#test-run)
+      - [Compilation](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process#compilation)
+      - [Packaging](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process#packaging)
 
 **Compilation Settings:**
 
@@ -19,7 +24,6 @@
 
 **Application Type Specifics:**
 
-  * [Plain Java SE Applications](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Plain-Java-SE-Applications)
   * [Tomcat Web Applications](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Tomcat-Web-Applications)
   * [Dynamic Libraries](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Invocation-Dynamic-Libraries)
   * [Windows Services](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Windows-Services)
