@@ -1,6 +1,7 @@
 ## Contents
 
   * [Method Inlining](#method-inlining)
+  * [Allocating Objects on the Stack](#allocating-objects-on-the-stack)
   * [Startup Accelerator](#startup-accelerator)
   * [Global Optimizer](#global-optimizer)
 
@@ -20,6 +21,22 @@ The available modes are:
 
 If you need to reduce the size of the executable, opt for the `low` or `tiny-methods-only` setting.
 Note that it does not necessarily worsen application performance.
+
+## Allocating Objects on The Stack
+
+As you know, the Java memory model has no stack objects - class instances put on the stack frame.
+All objects have to be allocated on the heap by the `new` operator and reclaimed by the garbage collector,
+even though the lifetimes of some objects are obvious.
+The Excelsior JET Optimizer performs so called escape analysis to approximate object lifetimes and allocate
+some objects and small arrays on the stack where possible.
+As a result, the compiled applications benefit from both faster object allocation and less intensive garbage collection.
+
+This optimization may however increase consumption of stack memory by application threads,forcing you
+to increase the maximum stack size, which in turn may compromise the scalability of your program.
+So if you are compiling a server-side Java application that runs thousands of threads simultaneously,
+you may wish to disable this optimization using the `<stackAllocation>` plugin parameter:
+
+`<stackAllocation>false</stackAllocation>`
 
 ## Startup Accelerator
 
@@ -46,13 +63,14 @@ in the same way as for a [Test Run](#performing-a-test-run).
 
 ## Global Optimizer
 
-The 32-bit versions of Excelsior JET feature the Global Optimizer - a powerful facility that has several
+Excelsior JET features the Global Optimizer - a powerful facility that has several
 important advantages over the default compilation mode:
 
 * single component linking yields an executable that does not require the dynamic libraries
   containing the standard Java library classes,
   thus reducing the size of the installation package and the disk footprint of the compiled application
-* global optimizations improve application performance and reduce the startup time and memory usage
+* global optimizations improve application performance and reduce its startup time and memory usage,
+  especially when combined with [profile guided optimization](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process#profiling).
 
 By default, Excelsior JET uses the *dynamic link model*. It only compiles application classes,
 linking them into an executable that depends on dynamic libraries containing precompiled

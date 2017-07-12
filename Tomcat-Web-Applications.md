@@ -22,6 +22,7 @@ application on a conventional JVM, this has the following benefits:
   * [Tomcat Configuration Parameters](#tomcat-configuration-parameters)
   * [Multiple Web Applications and Tomcat Installation Configuration](#multiple-web-applications-and-tomcat-installation-configuration)
   * [Test Run](#test-run)
+  * [Profiling](#profiling)
 
 
 ## Supported Tomcat Versions
@@ -39,7 +40,7 @@ To enable native compliation of your Tomcat Web application, you need to copy an
 <plugin>
 	<groupId>com.excelsiorjet</groupId>
 	<artifactId>excelsior-jet-maven-plugin</artifactId>
-	<version>0.9.5</version>
+	<version>1.1.0</version>
 	<configuration>
         <tomcatConfiguration>
              <tomcatHome></tomcatHome>
@@ -144,8 +145,6 @@ you may set within the `<tomcat>` section:
   a `<windowsService>` configuration section as described [here](Windows-Services#windows-service-configuration).
     **Note:** This functionality is only available in Excelsior JET 11.3 and above.
 
-**New in 0.9.5:**
-
 * `<allowUserToChangeTomcatPort>` -  if you opt for `excelsior-installer` packaging for Tomcat on Windows,
   you may have the Excelsior Installer wizard prompt the user to specify the Tomcat HTTP port during installation
   setting this parameter to `true`.
@@ -188,3 +187,8 @@ Technically, you can terminate it using <key>Ctrl-C</key>, but that would termin
 and would not constitute a correct Tomcat termination.
 So it is recommended to use the standard Tomcat `shutdown` script for correct Tomcat termination
 at the end of a Test Run. You may launch it from any standard Tomcat installation.
+
+## Profiling
+
+Profiling Tomcat Web applications is supported via the `jet:profile` Mojo.
+However, the same notice as for the Test Run applies: use the standard Tomcat `shutdown` script to ensure correct termination.

@@ -2,6 +2,7 @@
 
   * [Configuration](#configuration)
   * [Test Run](#test-run)
+  * [Profiling](#profiling)
 
 
 ## Configuration
@@ -13,7 +14,7 @@ add the following Excelsior JET Maven plugin configuration:
 <plugin>
 	<groupId>com.excelsiorjet</groupId>
 	<artifactId>excelsior-jet-maven-plugin</artifactId>
-	<version>0.9.5</version>
+	<version>1.1.0</version>
 	<configuration>
         <appType>dynamic-library</appType>
 	</configuration>
@@ -33,3 +34,12 @@ See `samples/Invocation` in your Excelsior JET installation directory for detail
 To test an invocation dynamic library, you may set
 a "test" `<mainClass>` in the plugin configuration. The `main` method of that class
 should in turn call methods that are subject for usage from a non-JVM language.
+
+## Profiling
+
+To enable PGO for an invocation dynamic library, use the same `jet:profile` Mojo.
+However, as a separate client application is likely needed to collect a representative execution profile,
+the plugin would only create a special profiling image at `target/jet/appToProfile`.
+That image contains the natively compiled library and any Excelsior JET Runtime files it requires.
+You would then need to run an application that would load that library and use it extensively.
+
