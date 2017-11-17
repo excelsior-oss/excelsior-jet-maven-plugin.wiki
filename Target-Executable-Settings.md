@@ -101,7 +101,7 @@ configuration:
 used to be enabled by default in plugin versions prior to 1.0.0.
 
 By default, the values of version-information resource strings are derived from project settings.
-The values of `<product>` and `<vendor>` configurations are used verbatim as
+The values of `<product>` and `<company>` configurations are used verbatim as
 `ProductName` and `CompanyName` respectively;
 other defaults can be changed using the `<windowsVersionInfo>` configuration section
 that has the following parameters:
