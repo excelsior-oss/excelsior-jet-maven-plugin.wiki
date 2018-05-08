@@ -15,7 +15,7 @@ of your `pom.xml` file:
 <plugin>
 	<groupId>com.excelsiorjet</groupId>
 	<artifactId>excelsior-jet-maven-plugin</artifactId>
-	<version>1.1.2</version>
+	<version>1.2.0</version>
 	<configuration>
 		<mainClass></mainClass>
 	</configuration>
