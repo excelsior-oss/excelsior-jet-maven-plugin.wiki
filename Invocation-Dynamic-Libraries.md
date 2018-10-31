@@ -14,9 +14,9 @@ add the following Excelsior JET Maven plugin configuration:
 <plugin>
 	<groupId>com.excelsiorjet</groupId>
 	<artifactId>excelsior-jet-maven-plugin</artifactId>
-	<version>1.2.0</version>
+	<version>1.3.0</version>
 	<configuration>
-        <appType>dynamic-library</appType>
+          <appType>dynamic-library</appType>
 	</configuration>
 </plugin>
 ```

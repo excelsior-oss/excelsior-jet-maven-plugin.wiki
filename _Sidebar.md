@@ -28,6 +28,7 @@
 
 **Application Type Specifics:**
 
+  * [Spring Boot Applications](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Spring-Boot-Applications)
   * [Tomcat Web Applications](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Tomcat-Web-Applications)
   * [Dynamic Libraries](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Invocation-Dynamic-Libraries)
   * [Windows Services](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Windows-Services)
