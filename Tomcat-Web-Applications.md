@@ -40,7 +40,7 @@ To enable native compliation of your Tomcat Web application, you need to copy an
 <plugin>
 	<groupId>com.excelsiorjet</groupId>
 	<artifactId>excelsior-jet-maven-plugin</artifactId>
-	<version>1.3.0</version>
+	<version>1.3.1</version>
 	<configuration>
         <tomcatConfiguration>
              <tomcatHome></tomcatHome>

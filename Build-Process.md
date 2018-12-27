@@ -186,6 +186,8 @@ By default, the plugin packs the contents of the
 `target/jet/app` directory into a zip archive named
 `${project.build.finalName}.zip`
 so as to aid single file re-distribution.
+To create `tar.gz` archive instead of `zip` use the `<packaging>tar-gz</packaging>`
+configuration parameter.
 
 On Windows and Linux, you can also set the `<packaging>excelsior-installer</packaging>`
 configuration parameter to have the plugin create an Excelsior Installer setup instead,
