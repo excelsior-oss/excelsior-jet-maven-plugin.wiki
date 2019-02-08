@@ -8,6 +8,7 @@
       - [Compilation](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process#compilation)
       - [Packaging](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process#packaging)
       - [Running](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process#running)
+      - [Goals Integation into Maven `pom.xml`](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process#goals-integation-into-maven-pomxml)
 
 **Compilation Settings:**
 

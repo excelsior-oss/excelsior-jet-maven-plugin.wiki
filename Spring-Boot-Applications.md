@@ -34,7 +34,7 @@ To enable native compliation of your Spring Boot application, you need to copy a
 <plugin>
 	<groupId>com.excelsiorjet</groupId>
 	<artifactId>excelsior-jet-maven-plugin</artifactId>
-	<version>1.3.1</version>
+	<version>1.3.2</version>
 	<configuration>
           <appType>spring-boot</appType>
 	</configuration>
